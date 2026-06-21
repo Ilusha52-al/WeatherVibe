@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WeatherVibe</string>
+
+    <!-- Навигация -->
+    <string name="nav_weather">Погода</string>
+    <string name="nav_forecast">Прогноз</string>
+    <string name="nav_chart">График</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Экран погоды -->
+    <string name="weather_title">Weather Vibe</string>
+    <string name="enter_city">Введите город</string>
+    <string name="city_hint">Например: London, Paris, Moscow</string>
+    <string name="get_weather">Получить погоду</string>
+    <string name="loading">Загрузка...</string>
+    <string name="loading_data">Загрузка данных...</string>
+    <string name="feels_like">Ощущается как</string>
+    <string name="humidity">Влажность</string>
+    <string name="refresh">Обновить</string>
+    <string name="enter_city_and_get">Введите город и нажмите "Получить погоду"</string>
+
+    <!-- Экран прогноза -->
+    <string name="forecast_title">Прогноз для %s</string>
+    <string name="forecast_loading">Загрузка прогноза...</string>
+    <string name="get_weather_first">Сначала получите погоду в городе на главном экране</string>
+    <string name="tomorrow">Завтра</string>
+    <string name="day_after_tomorrow">Послезавтра</string>
+    <string name="in_3_days">Через 3 дня</string>
+    <string name="in_4_days">Через 4 дня</string>
+    <string name="in_5_days">Через 5 дней</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="theme">Тема</string>
+    <string name="light_theme">Светлая</string>
+    <string name="dark_theme">Темная</string>
+    <string name="language">Язык</string>
+    <string name="russian">Русский</string>
+    <string name="english">English</string>
+    <string name="about">О приложении</string>
+    <string name="app_version">WeatherVibe v1.0</string>
+
+    <!-- Ошибки -->
+    <string name="error_network">Ошибка сети</string>
+    <string name="error_server">Ошибка сервера</string>
+    <string name="error_unknown">Неизвестная ошибка</string>
+</resources>
